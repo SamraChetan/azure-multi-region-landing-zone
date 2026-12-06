@@ -1,0 +1,3 @@
+environment    = "uat"
+india_location = "centralindia"
+usa_location   = "eastus2"

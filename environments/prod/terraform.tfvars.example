@@ -1,0 +1,3 @@
+environment    = "prod"
+india_location = "centralindia"
+usa_location   = "eastus2"
